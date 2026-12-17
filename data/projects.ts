@@ -41,8 +41,8 @@ export const projects: ProjectItem[] = [
       'Early-Bird Decoding: Accelerating Diffusion LLMs with Learnable Block Sizes and Parallel Sampling',
     authors:
       'Lixuan Wei*, Wei Zhou*, Jianwen Wu, Yipeng Shen, Meiling Wang, Haoran You',
-    venue: 'arXiv Preprint',
-    year: '2026',
+    venue: 'ICLR',
+    year: '2027',
     description:
       'A plug-in decoding framework for diffusion LLMs that learns variable-length blocks and position-aware parallel sampling, reaching up to 18.76× the throughput of vanilla decoding at comparable accuracy.',
     image: '/images/projects/early-bird-demo.jpg',

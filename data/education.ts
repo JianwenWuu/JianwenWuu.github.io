@@ -4,6 +4,7 @@ export type EducationItem = {
   startYear: string;
   endYear: string;
   location: string;
+  logo?: string;
   /** Optional muted line, e.g. thesis or honors (rich text). */
   description?: string;
   link?: string;
@@ -17,6 +18,7 @@ export const education: EducationItem[] = [
     startYear: '2026',
     endYear: 'Present',
     location: 'West Lafayette, Indiana',
+    logo: '/images/institutions/purdue.png',
   },
   {
     institution: 'Nanjing University',
@@ -24,5 +26,6 @@ export const education: EducationItem[] = [
     startYear: '2022',
     endYear: '2026',
     location: 'Suzhou & Nanjing, China',
+    logo: '/images/institutions/nanjing.svg',
   },
 ];

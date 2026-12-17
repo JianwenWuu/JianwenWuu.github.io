@@ -599,6 +599,18 @@ main [id] {
   padding-top: 24px;
   border-top: 1px solid var(--line);
 }
+.entry--with-logo {
+  --entry-logo-size: clamp(2.25rem, 6vw, 3.5rem);
+  display: grid;
+  grid-template-columns: var(--entry-logo-size) minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(0.75rem, 2vw, 1.125rem);
+}
+.entry__logo {
+  inline-size: var(--entry-logo-size);
+  block-size: var(--entry-logo-size);
+  object-fit: contain;
+}
 .entry__top,
 .entry__meta {
   font-family: var(--sans);
